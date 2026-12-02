@@ -51,15 +51,13 @@ d)	Steps to Clean Up (Terminate the Instance)
 Snap Shots:
  
 
-Snap Shot 1: Simple Storage Service (S3)
- 
+<img width="1125" height="725" alt="Screenshot 2026-12-02 182210" src="https://github.com/user-attachments/assets/9b01d44e-2ced-4988-89a9-29f4b0c5cebd" />
 
-Snap Shot 2:  EC2 (Elastic Compute Cloud) – Instance
+<img width="1121" height="707" alt="Screenshot 2026-12-02 182344" src="https://github.com/user-attachments/assets/eaad52c0-1174-46e5-ad8b-e722ce728d53" />
+<img width="1122" height="710" alt="Screenshot 2026-12-02 182553" src="https://github.com/user-attachments/assets/083c383b-789b-4771-8063-6eb548287c58" />
 
-
-
-
-
+<img width="1121" height="712" alt="Screenshot 2026-12-02 182731" src="https://github.com/user-attachments/assets/f13d26ee-48f4-4c64-abd6-c52a5c2f123b" />
+<img width="1117" height="716" alt="Screenshot 2026-12-02 182811" src="https://github.com/user-attachments/assets/36345e83-2271-44ba-9d33-b89b2961d754" />
 
 
 
@@ -67,7 +65,18 @@ Snap Shot 2:  EC2 (Elastic Compute Cloud) – Instance
 
 
 
+<img width="1122" height="722" alt="Screenshot 2026-12-02 182907" src="https://github.com/user-attachments/assets/4ac9624f-427b-4b17-beab-a7c093f571ce" />
 
+
+<img width="1117" height="727" alt="Screenshot 2026-12-02 182951" src="https://github.com/user-attachments/assets/89cec99e-081b-421d-8d50-12aa503d2ddf" />
+<img width="1126" height="722" alt="Screenshot 2026-12-02 183051" src="https://github.com/user-attachments/assets/901128d2-fd2c-4d59-8641-0aaef5b7f558" />
+
+<img width="1117" height="702" alt="Screenshot 2026-12-02 183106" src="https://github.com/user-attachments/assets/f60e2ac9-5180-4831-a44a-1a93aea733a5" />
+<img width="1127" height="713" alt="Screenshot 2026-12-02 183239" src="https://github.com/user-attachments/assets/cf1b3446-dbe1-4164-9827-2f99f8975edd" />
+
+
+<img width="1346" height="533" alt="Screenshot 2026-12-02 183355" src="https://github.com/user-attachments/assets/bfa514a6-878e-49f7-824f-b782c4ab930a" />
+<img width="1473" height="630" alt="Screenshot 2026-12-02 183415" src="https://github.com/user-attachments/assets/a9b28834-73a0-4cda-a154-164b28aeabd7" />
 
 
 
